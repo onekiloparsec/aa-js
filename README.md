@@ -23,6 +23,9 @@ implementations: [Swift (SwiftAA)](https://github.com/onekiloparsec/SwiftAA), [C
 `aa-js` is the backbone of scientific algorithms used
 in [Arcsecond.io](https://www.arcsecond.io).
 
+Maintained by Cédric Foellmi ([@onekiloparsec](https://github.com/onekiloparsec)), founder
+of [4Pi Technologies](https://4pi.tech).
+
 
 Main Changes in V4
 ================
