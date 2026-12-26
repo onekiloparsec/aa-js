@@ -43,7 +43,7 @@ export const orbitalElements: PlanetOrbitalElements = {
   eccentricity: [0.046_381_22, -0.000_027_293, 0.000_000_0789, 0.000_000_000_24],
   
   [Equinox.MeanOfTheDate]: {
-    meanLongitude: [314.055_005, 429.824_0561, 0.000_303_90, 0.000_000_026],
+    meanLongitude: [314.055_005, 429.864_0561, 0.000_303_90, 0.000_000_026],
     inclination: [0.773_197, 0.000_7744, 0.000_037_49, -0.000_000_092],
     longitudeOfAscendingNode: [74.005_957, 0.521_1278, 0.001_339_47, 0.000_018_484],
     longitudeOfPerihelion: [173.005_291, 1.486_3790, 0.000_214_06, 0.000_000_434]

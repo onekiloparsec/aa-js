@@ -23,7 +23,7 @@ export function precessEquatorialCoordinates (coords: EquatorialCoordinates, ini
   // xhi, z and theta are expressed in ArcSecond.
   const xhi = (2306.2181 + 1.39656 * T - 0.000139 * T2) * t + (0.30188 - 0.000344 * T) * t2 + 0.017998 * t3
   const z = (2306.2181 + 1.39656 * T - 0.000139 * T2) * t + (1.09468 + 0.000066 * T) * t2 + 0.018203 * t3
-  const theta = (2004.3109 - 0.85339 * T - 0.000217 * T2) * t - (0.42665 + 0.000217 * T) * t2 - 0.041833 * t3
+  const theta = (2004.3109 - 0.85330 * T - 0.000217 * T2) * t - (0.42665 + 0.000217 * T) * t2 - 0.041833 * t3
   
   const cosDec0 = Math.cos(coords.declination * DEG2RAD)
   const sinDec0 = Math.sin(coords.declination * DEG2RAD)
