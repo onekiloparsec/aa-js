@@ -49,7 +49,7 @@ export const orbitalElements: PlanetOrbitalElements = {
   
   [Equinox.StandardJ2000]: {
     meanLongitude: [181.979_801, 58517.815_6760, 0.000_001_65, -0.000_000_002],
-    inclination: [3.394_662, -0.000_8568, -0.000_032_44, 0.000_000_09],
+    inclination: [3.394_662, -0.000_8568, -0.000_032_44, 0.000_000_009],
     longitudeOfAscendingNode: [76.679_920, -0.278_0134, -0.000_142_57, -0.000_000_164],
     longitudeOfPerihelion: [131.563_703, 0.004_8746, -0.001_384_67, -0.000_005_695],
   }

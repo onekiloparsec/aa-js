@@ -50,4 +50,9 @@ describe('Uranus', () => {
     expect(delta).toBeGreaterThan(15)
     expect(delta).toBeLessThan(22)
   })
+
+  test('mean longitude referred to the mean equinox of the date', () => {
+    // 2065 June 24, from the coefficients of AA, Table 31.A
+    expect(Uranus.getMeanLongitude(2475460.5) % 360).toBeCloseTo(235.517526, 5)
+  })
 })

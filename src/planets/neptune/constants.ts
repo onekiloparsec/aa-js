@@ -37,12 +37,12 @@ export const constants: PlanetConstants = {
  * Reference: Astronomical Algorithms, J. Meus, pp. 212-215 (Table 31.A & 31.B).
  */
 export const orbitalElements: PlanetOrbitalElements = {
-  semiMajorAxis: [30.110_386_869, -0.000_000_1663, 0, 0],
+  semiMajorAxis: [30.110_386_869, -0.000_000_1663, 0.000_000_000_69, 0],
   eccentricity: [0.009_455_75, 0.000_006_033, 0, -0.000_000_000_05],
   
   [Equinox.MeanOfTheDate]: {
     meanLongitude: [304.348_665, 219.883_3092, 0.000_308_82, 0.000_000_018],
-    inclination: [1.769_953, -0.009_3082, -0.000_007_08, 0.000_000_27],
+    inclination: [1.769_953, -0.009_3082, -0.000_007_08, 0.000_000_027],
     longitudeOfAscendingNode: [131.784_057, 1.102_2039, 0.000_259_52, -0.000_000_637],
     longitudeOfPerihelion: [48.120_276, 1.426_2957, 0.000_384_34, 0.000_000_020]
   },
