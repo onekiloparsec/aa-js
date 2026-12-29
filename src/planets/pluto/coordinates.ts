@@ -37,7 +37,7 @@ export function getEclipticLongitude (jd: JulianDay): Degree {
       + (longitudeCoefficients as CoordsCoefficient[])[index].B * Math.cos(alpha)
   }, 0)
   
-  return fmod360(L / 1e8 + 238.958116 + 144.96 * T)
+  return fmod360(L / 1e6 + 238.958116 + 144.96 * T)
 }
 
 /**
@@ -63,7 +63,7 @@ export function getEclipticLatitude (jd: JulianDay): Degree {
       + (latitudeCoefficients as CoordsCoefficient[])[index].B * Math.cos(alpha)
   }, 0)
   
-  return fmod90(B / 1e8 - 3.908239)
+  return fmod90(B / 1e6 - 3.908239)
 }
 
 /**
@@ -89,7 +89,7 @@ export function getRadiusVector (jd: JulianDay): AstronomicalUnit {
       + (radiusCoefficients as CoordsCoefficient[])[index].B * Math.cos(alpha)
   }, 0)
   
-  return fmod90(R / 1e8 + 40.7241346)
+  return fmod90(R / 1e7 + 40.7241346)
 }
 
 /**

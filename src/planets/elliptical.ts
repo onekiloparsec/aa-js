@@ -1,6 +1,7 @@
 import { DEG2RAD, RAD2DEG } from '@/constants'
 import {
   AstronomicalUnit,
+  Degree,
   EclipticCoordinates,
   Equinox,
   JulianDay,
@@ -121,6 +122,18 @@ export function getPlanetGeocentricDistance (jd: JulianDay,
   return details.Delta
 }
 
+
+/** @private */
+export function getPlanetPhaseAngle (jd: JulianDay,
+                                     Delta: AstronomicalUnit,
+                                     radiusVectorFunc: QuantityInAstronomicalUnitAtJulianDayFunction): Degree {
+  // Delta is the distance to where the planet was one light-time ago, hence r must be of that moment too.
+  const r = radiusVectorFunc(jd - getLightTimeFromDistance(Delta))
+  const R = Earth.getRadiusVector(jd)
+  // Rounding must not push the cosine outside [-1, 1] when the three bodies are aligned.
+  const cosine = (r * r + Delta * Delta - R * R) / (2 * r * Delta)
+  return RAD2DEG * Math.acos(Math.min(1, Math.max(-1, cosine)))
+}
 
 /** @private */
 export function getPlanetGeocentricEclipticCoordinates (jd: JulianDay,
